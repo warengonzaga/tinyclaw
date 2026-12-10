@@ -1,0 +1,38 @@
+{
+  "author": "Waren Gonzaga",
+  "bugs": {
+    "url": "https://github.com/warengonzaga/tinyclaw/issues"
+  },
+  "dependencies": {
+    "@tinyclaw/types": "workspace:*"
+  },
+  "description": "Floo tools plugin for Tiny Claw: build and run production web apps through the Floo MCP server",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "homepage": "https://github.com/warengonzaga/tinyclaw/tree/main/plugins/tools/plugin-tools-floo#readme",
+  "keywords": [
+    "tinyclaw",
+    "plugin",
+    "tools",
+    "floo",
+    "mcp"
+  ],
+  "license": "GPL-3.0",
+  "main": "./dist/index.js",
+  "name": "@tinyclaw/plugin-tools-floo",
+  "repository": {
+    "directory": "plugins/tools/plugin-tools-floo",
+    "type": "git",
+    "url": "git+https://github.com/warengonzaga/tinyclaw.git"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "type": "module",
+  "types": "./dist/index.d.ts",
+  "version": "0.1.0"
+}

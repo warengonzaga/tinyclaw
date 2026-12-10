@@ -9,7 +9,8 @@
     "packages/*",
     "src/*",
     "plugins/channel/*",
-    "plugins/provider/*"
+    "plugins/provider/*",
+    "plugins/tools/*"
   ],
   "scripts": {
     "dev": "bun run --cwd src/cli dev",
